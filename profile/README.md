@@ -15,7 +15,7 @@ Please give a star⭐ to support my work if you like my projects.
 - [wechat-cli](https://github.com/systemxlabs/wechat-cli): 与 Wechat iLink bot 交互的命令行工具
 
 Archived
-- [amux](https://github.com/systemxlabs/amux): 跨多机器、多 agent 的个人开发环境，把 agent 交给模型厂商，在其上构建支持工作流与群聊的会话协作
+- [amux](https://github.com/systemxlabs/amux): 基于 ACP v2 协议在 Claude Code / Codex 等 Harness 之上构建的跨多机器、多 Agent 的支持工作流和群聊模式的个人开发环境
 - [babata](https://github.com/systemxlabs/babata): 一个探索完全 AI 驱动的 agent harness 项目
 - [ballista-mvp](https://github.com/systemxlabs/ballista-mvp): 一个最小分布式查询引擎实现，代码裁剪自 [datafusion-ballista](https://github.com/apache/datafusion-ballista)
 - [sqlparser-nom](https://github.com/systemxlabs/sqlparser-nom): 使用 nom 框架编写的 SQL 解析器
